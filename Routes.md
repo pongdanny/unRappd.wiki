@@ -6,7 +6,7 @@ GET /api/auth/signout
 POST /api/auth/register
 
 # Splash Page
-GET /
+GET /splash
 
 # Artists
 GET /api/artists
