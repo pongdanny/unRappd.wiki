@@ -11,12 +11,18 @@ GET /
 # Artists
 GET /api/artists
 
-GET/POST/PATCH/DELETE /api/artists/:id/checkins
+GET/POST/PATCH/DELETE /api/artists/:id
 
-GET/POST/PATCH/DELETE /api/artists/:id/songs
 
 # Songs
 GET /api/songs
+
+GET/POST/PATCH/DELETE /api/songs/:id
+
+# Checkins
+GET /api/checkins
+
+GET/POST/PATCH/DELETE /api/checkins/:id
 
 # Profile Page
 GET /profile
